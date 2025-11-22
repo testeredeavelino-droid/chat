@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=pan-overlay">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="../static/css/formulario.css">
+</head>
+<body>
+    
+    <main>
+        <img src="../static/imagem/inicio1.jpg" alt="">
+        <div class="conteiner-login">
+                        
+
+                        <div class="form" action="#" id="form">
+                            <img class="none" src="../static/imagem-formulario/vazo.jpg" alt="">
+                           <div class="baixo">
+                            <div class="texto-inicial-login">
+                                <div class="icone-login">
+                                    <li class="icone-login-cont">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-chat-dots-fill" viewBox="0 0 16 16">
+                                        <path d="M16 8c0 3.866-3.582 7-8 7a9 9 0 0 1-2.347-.306c-.584.296-1.925.864-4.181 1.234-.2.032-.352-.176-.273-.362.354-.836.674-1.95.77-2.966C.744 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7M5 8a1 1 0 1 0-2 0 1 1 0 0 0 2 0m4 0a1 1 0 1 0-2 0 1 1 0 0 0 2 0m3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/>
+                                        </svg>
+                                    </li>
+                                </div>
+                                <div class="texto-icone-login">
+                                    <p>Bem vindo de Volta</p>
+                                    <li>Faça Login na sua conta| chat de conversa</li>
+                                </div>
+                            </div>
+                            <div class="resultado-2">
+                                <b class="b-resultado-2" id="resultado-2"></b>
+                            </div><br>
+                            <h2>
+                                
+                                <b>Login</b>
+                                
+                                    <div class="loaging">
+                                                        <div class="spinner center">
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                        </div>
+                                    </div>
+                                
+                            </h2>
+                            <!-- <label for="Nome">Telefone</label> -->
+                            <input type="number" name="nome" id="telefone" placeholder="Telefone">
+                            <!-- <label for="senha">Senha</label> -->
+                            <input type="password" name="senha" id="senha" placeholder="******">
+                            <button onclick="login_usuario()">Login</button>
+
+                            <p onclick="registro()">registro</p>
+                          </div>
+                        </div>
+                        <div class="form2" id="form2" action="#">
+                            <img class="none" src="../static/imagem-formulario/vazo.jpg" alt="">
+                            <div class="baixo-2">
+                                                    <!-- inicio da formatação do loading -->
+                                                    
+                                                    <div class="resultado">
+                                                        <b class="b-resultado" id="resultado"></b>
+                                                    </div>
+
+                                                    <!-- fim da formatação do loading -->
+                                                    <h2>
+                                                        Registro
+                                                        <div class="loaging-2">
+                                                        <div class="spinner center">
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                            <div class="spinner-blade"></div>
+                                                        </div>
+                                                    </div>
+                                                    </h2>
+                                                     <label for="nome">Nome</label>
+                                                     <input type="text" placeholder="Nome" name="nome" id="NOME">
+                                                     <label for="apelido">Apelido</label>
+                                                     <input type="text" placeholder="Apelido" name="aeplido" id="APELIDO">
+                                                     <label for="senha">Senha</label>
+                                                     <input type="password" placeholder="**********" name="senha" id="SENHA">
+                                                     <label for="confirmar">Confirmar</label>
+                                                     <input type="password" placeholder="**********" name="confirmar" id="CONFIRMAR">
+                                                     <label for="telefone">Telefone</label>
+                                                     <input type="tel" placeholder="Telefone" name="telefone" id="TELEFONE">
+                                                     <label for="email">IBAN</label>
+                                                     <input type="email" placeholder="Digite seu IBAN" name="IBAN" id="IBAN">
+                                                     <div class="btn-box">
+                                                        <button class="button" onclick="registro_usuario()">registrar</button>
+                                                        <button class="login"  onclick="login()">Login</button>
+                                                     </div>
+                                                    <!-- <div class="conteiner-btn">
+                                                        <button onclick="registro_usuario()">registrar</button>
+                                                        <p onclick="login()">Login</p>
+                                                    </div> -->
+
+                            </div>
+                            
+                        </div>
+        </div>
+    </main>
+       <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.8.1/socket.io.js"></script>
+    <script src="../static/js/formulario.js"></script>
+    <script src="../static/js/modo-claro.js"></script>
+
+    
+
+</body>
+</html>
